@@ -1,0 +1,6 @@
+- English–Vietnamese Interface: Seamlessly toggle between languages with full UI and response adaptation
+- Smart Scheduling: Leverages Google's Gemini 2.5 Pro model to generate optimized, personalized task schedules
+- Productivity Insights: Visual timelines, metrics, and downloadable CSV exports for easy tracking and analysis
+- Secure API Handling: Backend-managed API keys for safe deployment and clean user experience
+- Modular Localization: Easy-to-extend translation system with JSON-based language packs
+- Now the Google Calendar doesn't work yet because of API limitation for non verified app. But it's implemented in the codebase already, just credential issues.
